@@ -40,7 +40,7 @@ float current = sensor.getCurrent();
 Metoda `getCurrent()` vraća trenutnu vrednost struje izmerenu senzorom.
 
 ## Primer koda
-```
+```cpp
 #include <ACS712.h>
 
 ACS712 sensor(A0, ACS712_20A);
